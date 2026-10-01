@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1a1a1e">
+  <title>Finalizar compra | CodeExp</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/products.js" defer></script>
+  <script src="js/checkout.js" defer></script>
+</head>
+<body class="checkout-page">
+  <header class="site-header"><div class="header-inner page-width"><a class="brand" href="index.html"><span class="brand-mark">&lt;/&gt;</span><span>CodeExp<span class="brand-dot">.</span></span></a><a class="back-link" href="index.html">← Voltar à loja</a></div></header>
+  <main class="checkout-main page-width" id="conteudo">
+    <div class="checkout-heading"><p class="eyebrow">ÚLTIMO PASSO</p><h1>Finalizar compra</h1><p>Confira seu pedido e escolha uma forma de pagamento demonstrativa.</p></div>
+    <div class="checkout-layout">
+      <form class="checkout-form" data-checkout-form>
+        <section class="checkout-section"><div class="checkout-step"><span>01</span><div><h2>Seus dados</h2><p>Usaremos os dados somente nesta demonstração.</p></div></div><label for="customer-name">Nome</label><input id="customer-name" name="name" autocomplete="name" required placeholder="Seu nome completo"><label for="customer-email">E-mail</label><input id="customer-email" name="email" type="email" autocomplete="email" required placeholder="voce@exemplo.com"></section>
+        <section class="checkout-section"><div class="checkout-step"><span>02</span><div><h2>Forma de pagamento</h2><p>Nenhum dado financeiro será solicitado.</p></div></div><div class="payment-options"><label class="payment-option"><input type="radio" name="payment" value="Cartão" checked><span class="payment-icon">▤</span><span><strong>Cartão</strong><small>Até 12x · demonstração</small></span><i></i></label><label class="payment-option"><input type="radio" name="payment" value="Pix"><span class="payment-icon">⌘</span><span><strong>Pix</strong><small>Pagamento simulado</small></span><i></i></label><label class="payment-option"><input type="radio" name="payment" value="Boleto"><span class="payment-icon">▥</span><span><strong>Boleto</strong><small>Pagamento simulado</small></span><i></i></label></div></section>
+        <p class="checkout-disclaimer">Protótipo acadêmico: esta etapa não processa pagamentos nem transmite seus dados.</p>
+        <button class="button button-primary checkout-submit" type="submit">Finalizar pedido <span>→</span></button>
+        <a class="checkout-back" href="index.html">← Continuar escolhendo</a>
+      </form>
+      <aside class="order-summary"><div class="summary-heading"><p class="eyebrow">REVISÃO</p><h2>Resumo do pedido</h2></div><div class="order-items" data-order-items></div><div class="order-totals"><div><span>Subtotal</span><strong data-order-subtotal>R$ 0,00</strong></div><div><span>Desconto</span><strong>—</strong></div><div class="order-total"><span>Total</span><strong data-order-total>R$ 0,00</strong></div></div><p class="annual-note">Acesso válido por 12 meses a partir da contratação.</p></aside>
+    </div>
+    <section class="order-success" data-order-success hidden role="status"><span class="success-mark">✓</span><p class="eyebrow">PEDIDO CONFIRMADO</p><h2>Pedido realizado com sucesso!</h2><p>Esta foi uma simulação. Nenhum pagamento foi feito. Obrigado por conhecer a CodeExp.</p><a class="button button-primary" href="index.html">Voltar para a loja <span>→</span></a></section>
+  </main>
+  <footer class="checkout-footer"><div class="page-width"><span>© 2026 CodeExp</span><span>Checkout demonstrativo · Sem cobrança real</span></div></footer>
+</body>
+</html>
